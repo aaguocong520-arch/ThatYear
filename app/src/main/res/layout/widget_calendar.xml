@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wc_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#FBF6EA"
+    android:gravity="center_vertical"
+    android:padding="8dp">
+
+    <!-- 左：时钟 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.28"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <TextClock
+            android:id="@+id/wt_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:format24Hour="HH:mm:ss"
+            android:format12Hour="HH:mm:ss"
+            android:textSize="17sp"
+            android:textColor="#9E1B1E"
+            android:textStyle="bold" />
+
+        <TextClock
+            android:id="@+id/wt_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:format24Hour="M月d日 EEEE"
+            android:format12Hour="M月d日 EEEE"
+            android:textSize="9sp"
+            android:textColor="#2B2B2E" />
+    </LinearLayout>
+
+    <!-- 中：今日 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.26"
+        android:layout_marginLeft="6dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/widget_panel"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/wt_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#9E1B1E"
+            android:includeFontPadding="false"
+            android:layout_marginLeft="4dp"
+            android:text="" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="4dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/wt_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="8.5sp"
+                android:textColor="#2B2B2E"
+                android:text="" />
+
+            <TextView
+                android:id="@+id/wt_lunar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:textSize="8sp"
+                android:textColor="#8A8A8E"
+                android:text="" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 右：红卡 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.46"
+        android:layout_marginLeft="6dp"
+        android:orientation="vertical"
+        android:background="@drawable/widget_bg"
+        android:paddingLeft="8dp" android:paddingRight="8dp"
+        android:paddingTop="5dp" android:paddingBottom="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="那年"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="#FFF3D0" />
+
+        <TextView
+            android:id="@+id/wt_quote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textSize="8sp"
+            android:textColor="#E8C36A"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/wc_c1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:maxLines="2"
+            android:textSize="8.5sp"
+            android:textColor="#FFF6E2"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/wc_c2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:textSize="8.5sp"
+            android:textColor="#FFF6E2"
+            android:text="" />
+    </LinearLayout>
+</LinearLayout>

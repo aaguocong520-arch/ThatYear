@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="BaseAppTheme" />
+    <style name="BaseAppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#B01F24</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="PageTheme" parent="BasePageTheme" />
+    <style name="BasePageTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#B01F24</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

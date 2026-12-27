@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">那年</string>
+    <string name="a11y_desc">仅用于保持 App 存活，让每日纪念日提醒准时送达。本服务不读取屏幕内容、不执行任何操作。</string>
+</resources>
